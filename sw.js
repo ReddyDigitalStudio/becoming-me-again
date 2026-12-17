@@ -1,5 +1,5 @@
-const CACHE='bma-v6-glass-20261217';
-const FILES=['./','index.html','dreams.js','design.js','v6.js','glass.css','manifest.webmanifest','icon-192.png','icon-512.png','elegant-regular.woff','elegant-bold.woff','body-regular.woff','body-bold.woff','MEDIA-CREDITS.txt','bg-ocean.jpg','bg-underwater.jpg','bg-night.jpg','bg-forest.jpg','bg-modern.jpg','bg-professional.jpg','bg-rose.jpg','bg-desert.jpg','bg-zen.jpg','waves.mp4','audio-ocean.mp3','audio-jazz.mp3','audio-meditation.mp3','audio-rain.mp3','audio-thunder.mp3','audio-crickets.mp3','audio-waterfall.mp3','audio-bowl.mp3'];
+const CACHE='bma-v7-20261217';
+const FILES=['./','index.html','dreams.js','design.js','v6.js','daily-content.js','v7-reminders.js','glass.css','manifest.webmanifest','icon-192.png','icon-512.png','elegant-regular.woff','elegant-bold.woff','body-regular.woff','body-bold.woff','MEDIA-CREDITS.txt','bg-ocean.jpg','bg-underwater.jpg','bg-night.jpg','bg-forest.jpg','bg-modern.jpg','bg-professional.jpg','bg-rose.jpg','bg-desert.jpg','bg-zen.jpg','waves.mp4','audio-ocean.mp3','audio-jazz.mp3','audio-meditation.mp3','audio-rain.mp3','audio-thunder.mp3','audio-crickets.mp3','audio-waterfall.mp3','audio-bowl.mp3'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('bma-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{
@@ -12,3 +12,4 @@ self.addEventListener('fetch',e=>{
  if(cached)return cached;let r=await fetch(req);if(r.ok&&r.status===200&&!range&&FILES.some(f=>new URL(f,self.registration.scope).href===req.url))await cache.put(req,r.clone());return r;
  })());
 });
+

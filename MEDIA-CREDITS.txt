@@ -3,12 +3,13 @@ All audio and video is bundled without streaming subscriptions.
 Recordings were converted to MP3, excerpted where long, and given short fades.
 Ocean waves: Luftrum, "Oceanwavescrushing.ogg", CC BY 3.0
 https://commons.wikimedia.org/wiki/File:Oceanwavescrushing.ogg
-Gentle rain: ジダネ, "Rain.ogg", public domain
-https://commons.wikimedia.org/wiki/File:Rain.ogg
-Rain & thunder: ezwa, "Rain and thunder (1).ogg", public domain
-https://commons.wikimedia.org/wiki/File:Rain_and_thunder_(1).ogg
-Night crickets: Serg Childed, "Crickets choir.ogg", CC BY-SA 4.0
-https://commons.wikimedia.org/wiki/File:Crickets_choir.ogg
+Gentle rain: cori, "Rain against the window.ogg", public domain. Converted excerpt with filter and fades.
+https://commons.wikimedia.org/wiki/File:Rain_against_the_window.ogg
+Rain & thunder: Caesar, "Rain and thunder.ogg", public domain; Jonathan Hunt, "Thunder Claps.ogg", CC BY-SA 4.0. Mixed, filtered, normalized and converted; resulting track CC BY-SA 4.0.
+https://commons.wikimedia.org/wiki/File:Rain_and_thunder.ogg
+https://commons.wikimedia.org/wiki/File:Thunder_Claps.ogg
+Night crickets: Thatcher, "Field cricket Gryllus pennsylvanicus.ogg", CC BY-SA 3.0. Filtered, normalized, faded and converted; resulting track CC BY-SA 3.0.
+https://commons.wikimedia.org/wiki/File:Field_cricket_Gryllus_pennsylvanicus.ogg
 Waterfall: Benzband, "Water fall.ogg", CC BY-SA 3.0
 https://commons.wikimedia.org/wiki/File:Water_fall.ogg
 Singing bowl: Юкатан, "Singing bowl.ogg", CC BY-SA 3.0
@@ -26,3 +27,13 @@ https://github.com/musescore/musescore-old/commit/90c33ef9d87b3f5ff92efd3b07d89e
 No soundfont software required for playback.
 Theme photographs generated for this project.
 Typography: Cormorant Garamond and Nunito, SIL Open Font License 1.1. See FONT-LICENSE files. Fonts subsetted for web delivery.
+
+
+V7 CONTENT CREDITS
+Daily motivational reflections, affirmations, spiritual encouragement, prayer and ancestral reflection: original editorial content developed for Becoming Me Again, including varied reflective templates.
+Scripture: King James Version (KJV), public domain in the United States. Text dataset: https://github.com/scrollmapper/bible_databases (KJV.json). Read passages in their original context.
+Cultural background (not a dream interpretation source):
+National Park Service — Hoodoo in St. Louis: An African American Religious Tradition:
+https://www.nps.gov/articles/000/hoodoo-in-st-louis-an-african-american-religious-tradition.htm
+UNESCO — Ifá divination system:
+https://ich.unesco.org/en/RL/ifa-divination-system-00146
