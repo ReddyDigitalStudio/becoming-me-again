@@ -1,0 +1,50 @@
+:root{--scene:url('bg-ocean.jpg');--tone:#063e45;--accentcolor:#e5c68f;--papercolor:#eaf2ee;--glasslevel:.68}
+body[data-v6]{--bg:var(--papercolor);--ink:#173439;--muted:#496064;--line:rgba(255,255,255,.60);--accent:var(--tone);--gold:#80602e;--gold2:var(--accentcolor);--btn1:var(--tone);--btn2:var(--tone);--btnink:#fff;--field:rgba(255,255,255,.74);--chip:rgba(255,255,255,.56);--paper:none;min-height:100dvh;background:linear-gradient(155deg,color-mix(in srgb,var(--papercolor) 92%,transparent),color-mix(in srgb,var(--papercolor) 80%,transparent)),var(--scene) center/cover fixed}
+body[data-v6][data-lux-dark=true]{--ink:#f6f3e9;--muted:#cedbd9;--accent:#f5d9a9;--gold:#e6c88e;--line:rgba(255,255,255,.24);--btn1:var(--accentcolor);--btn2:#b99462;--btnink:#213335;--field:rgba(5,27,32,.43);--chip:rgba(255,255,255,.10);background:linear-gradient(145deg,rgba(6,22,30,.60),rgba(5,22,29,.87)),var(--scene) center/cover fixed}
+body[data-v6] #starfield{display:none}body[data-v6] main{max-width:680px;padding:17px 15px 112px}body[data-v6] .top{padding:6px 3px 12px}.brand svg{box-shadow:none!important}
+body[data-v6] .card,body[data-v6] .tile{background:linear-gradient(140deg,rgba(255,255,255,var(--glasslevel)),rgba(255,255,255,.36));border:1px solid var(--line);box-shadow:0 8px 32px rgba(12,41,42,.10);backdrop-filter:blur(17px);-webkit-backdrop-filter:blur(17px);border-radius:25px}
+body[data-v6][data-lux-dark=true] .card,body[data-v6][data-lux-dark=true] .tile{background:linear-gradient(140deg,rgba(255,255,255,calc(var(--glasslevel)*.27)),rgba(10,32,40,.36));box-shadow:0 8px 32px #0002}
+body[data-v6] .card:before,body[data-v6] .card:after{display:none}
+body[data-v6] .hero{min-height:500px;border-radius:32px;margin-top:5px;justify-content:flex-end;border:1px solid rgba(255,255,255,.45)}
+body[data-v6] .hero .sky{background:var(--hero,var(--scene)) center/cover no-repeat}
+body[data-v6] .hero .sky svg{display:none}
+#oceanVideo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+body[data-v6] .hero:after{background:linear-gradient(180deg,rgba(4,22,30,.20),rgba(5,27,33,.15) 26%,rgba(4,25,34,.78))}
+body[data-v6] .herotext{padding:23px 20px}
+body[data-v6] .homeBrand{font-size:clamp(48px,12vw,76px);font-weight:500;letter-spacing:-.045em;line-height:.90;margin:18px 0 24px;text-wrap:initial}
+body[data-v6] .greet{font-size:15px;letter-spacing:.025em;margin:0!important}body[data-v6] .date{font-size:12px;margin:2px 0!important}
+.heroQuote{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.24);border-radius:22px;padding:19px;backdrop-filter:blur(19px);-webkit-backdrop-filter:blur(19px)}
+.heroQuote h2{font-size:clamp(29px,7vw,42px);line-height:1.06}.heroQuote .lbl{color:#ffe3af;margin:0 0 8px}.heroQuote p{font-size:14px;margin:12px 0!important}.heroQuote .pill{color:#fff5e0;background:#ffffff18;border:1px solid #ffffff35}
+body[data-v6] .scene{height:235px;background:var(--scene) center/cover no-repeat;border:1px solid #ffffff45}
+body[data-v6] .scene>svg{display:none}
+body[data-v6] .scene:after{background:linear-gradient(180deg,transparent,#071e28bc)}
+body[data-v6] button{transition:background-color .2s,transform .2s}
+body[data-v6] .nav{background:color-mix(in srgb,var(--tone) 86%,transparent);border:1px solid #ffffff3b;backdrop-filter:blur(25px);-webkit-backdrop-filter:blur(25px);box-shadow:0 8px 30px #001a2650}
+body[data-v6] .nav button.active{color:#ffe1b4;background:#ffffff18}
+body[data-v6] .grid{gap:12px}body[data-v6] .tile{text-align:left;padding:18px 15px;color:var(--ink);min-height:110px}body[data-v6] .tile b{font-family:var(--serif);font-size:22px;line-height:1.1}body[data-v6] .tile small{color:var(--muted)}
+.home-start{display:block;width:100%;margin:12px 0}
+.theme-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+.theme-grid button{position:relative;display:flex;align-items:flex-end;height:110px;background-size:cover;background-position:center;border-radius:17px;box-shadow:none;border:2px solid transparent;padding:9px;color:#fff;text-align:left;font-size:14px;text-shadow:0 1px 6px #000}
+.theme-grid button[aria-pressed=true]{border-color:var(--accentcolor);outline:2px solid var(--accent);outline-offset:2px}
+.theme-grid button span{background:#071c29a6;border-radius:9px;padding:3px 7px;backdrop-filter:blur(8px)}
+.playing-card{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:110px;border-radius:21px;padding:18px;background:linear-gradient(140deg,#ffffff22,#00000010);border:1px solid var(--line);margin-bottom:10px}
+.playing-card button{width:58px;height:58px;flex:none;font-size:24px;padding:0}
+.playing-card .lbl{margin:0 0 7px}
+.soundlist button{display:flex;align-items:center;gap:9px;font-size:14px;padding:14px 10px}
+.soundlist button span{font-size:19px;line-height:1}.soundlist button[aria-pressed=true]{outline:1px solid var(--gold2)}
+#followAudio{width:auto;vertical-align:middle;accent-color:var(--accent)}
+#prayerHistory article{padding:12px 0;border-top:1px solid var(--line);white-space:pre-wrap}
+#pinOverlay{position:fixed;inset:0;z-index:1000;background:linear-gradient(145deg,#062c36,#0c4551);color:#fff;display:grid;place-items:center;padding:24px}
+#pinOverlay[hidden]{display:none}#pinOverlay>div{width:min(100%,360px);border:1px solid #ffffff55;padding:28px;border-radius:28px;background:#ffffff14}
+#pinOverlay h2{font-size:40px}#pinOverlay input{background:#ffffff20;color:white;margin-bottom:10px}#pinOverlay button{width:100%;background:#e4c997;color:#163036}#unlockStatus{min-height:24px;color:#ffdaad}
+body.locked main,body.locked .nav{visibility:hidden}
+body[data-v6][data-font=modern]{--serif:system-ui,sans-serif}body[data-v6][data-font=classic]{--serif:Georgia,'Times New Roman',serif}
+[hidden]{display:none!important}
+@media(max-width:400px){body[data-v6] .hero{min-height:470px}body[data-v6] .card{padding:18px 15px}.theme-grid button{height:100px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+@font-face{font-family:Sanctuary;src:url('elegant-regular.woff') format('woff');font-weight:400 600;font-display:swap}
+@font-face{font-family:Sanctuary;src:url('elegant-bold.woff') format('woff');font-weight:700 900;font-display:swap}
+@font-face{font-family:SanctuarySans;src:url('body-regular.woff') format('woff');font-weight:400 600;font-display:swap}
+@font-face{font-family:SanctuarySans;src:url('body-bold.woff') format('woff');font-weight:700 900;font-display:swap}
+body[data-v6]{--serif:Sanctuary,Georgia,serif;--sans:SanctuarySans,system-ui,sans-serif}
+body[data-v6][data-motion=static] .tw,body[data-v6][data-motion=static] .spark,body[data-v6][data-motion=static] .shine{animation:none!important}

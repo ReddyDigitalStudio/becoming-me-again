@@ -1,0 +1,28 @@
+BECOMING ME AGAIN — MEDIA CREDITS
+All audio and video is bundled without streaming subscriptions.
+Recordings were converted to MP3, excerpted where long, and given short fades.
+Ocean waves: Luftrum, "Oceanwavescrushing.ogg", CC BY 3.0
+https://commons.wikimedia.org/wiki/File:Oceanwavescrushing.ogg
+Gentle rain: ジダネ, "Rain.ogg", public domain
+https://commons.wikimedia.org/wiki/File:Rain.ogg
+Rain & thunder: ezwa, "Rain and thunder (1).ogg", public domain
+https://commons.wikimedia.org/wiki/File:Rain_and_thunder_(1).ogg
+Night crickets: Serg Childed, "Crickets choir.ogg", CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Crickets_choir.ogg
+Waterfall: Benzband, "Water fall.ogg", CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Water_fall.ogg
+Singing bowl: Юкатан, "Singing bowl.ogg", CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Singing_bowl.ogg
+Ocean footage: MGA Photography, "Overhead view of waves on the shore.webm", CC BY 3.0
+https://commons.wikimedia.org/wiki/File:Overhead_view_of_waves_on_the_shore.webm
+Converted to muted MP4, downscaled and excerpted.
+Converted share-alike recordings are distributed under the same respective licenses.
+https://creativecommons.org/licenses/by/3.0/
+https://creativecommons.org/licenses/by-sa/3.0/
+https://creativecommons.org/licenses/by-sa/4.0/
+Soulful jazz and meditation: original arrangements rendered with FluidSynth and digital instrument samples from TimGM6mb (Tim Brechbill, David Bolton). Not a commercial artist recording or a live saxophone performance. The composition source (MUSIC-SOURCE.py), license and rendered tracks are distributed under GPL-2. Soundfont source:
+https://packages.debian.org/stable/timgm6mb-soundfont
+https://github.com/musescore/musescore-old/commit/90c33ef9d87b3f5ff92efd3b07d89eb455fb1fef
+No soundfont software required for playback.
+Theme photographs generated for this project.
+Typography: Cormorant Garamond and Nunito, SIL Open Font License 1.1. See FONT-LICENSE files. Fonts subsetted for web delivery.
